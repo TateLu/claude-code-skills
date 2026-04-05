@@ -1,0 +1,47 @@
+{
+  "name": "claude-code-skills",
+  "owner": {
+    "name": "harutya",
+    "email": "[email protected]"
+  },
+  "metadata": {
+    "description": "Claude Code Skills 集合 - 提供项目分析和文档生成的强大工具",
+    "version": "1.0.0",
+    "pluginRoot": "./skills"
+  },
+  "plugins": [
+    {
+      "name": "system-analyze",
+      "source": "./system-analyze",
+      "description": "深入分析项目代码设计，生成包含 Mermaid 流程图的完整系统设计文档",
+      "version": "1.0.0",
+      "author": {
+        "name": "harutya"
+      },
+      "keywords": ["analysis", "documentation", "architecture", "design", "mermaid"],
+      "category": "documentation"
+    },
+    {
+      "name": "example-generator",
+      "source": "./example-generator",
+      "description": "基于系统设计分析文档，生成易于理解的应用示例和使用指南",
+      "version": "1.0.0",
+      "author": {
+        "name": "harutya"
+      },
+      "keywords": ["examples", "documentation", "tutorial", "guide"],
+      "category": "documentation"
+    },
+    {
+      "name": "example",
+      "source": "./example",
+      "description": "示例 skill，展示 skill 的基本结构和配置方式",
+      "version": "1.0.0",
+      "author": {
+        "name": "harutya"
+      },
+      "keywords": ["example", "template", "tutorial"],
+      "category": "development"
+    }
+  ]
+}
