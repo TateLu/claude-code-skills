@@ -18,7 +18,7 @@
       "author": {
         "name": "harutya"
       },
-      "keywords": ["系统分析", "文档生成", "架构设计", "设计文档", "流程图", "mermaid"],
+      "keywords": ["系统分析", "技术架构", "架构设计", "系统设计",],
       "category": "documentation"
     },
     {
@@ -29,7 +29,7 @@
       "author": {
         "name": "harutya"
       },
-      "keywords": ["示例生成", "文档生成", "教程", "使用指南", "应用示例"],
+      "keywords": [ "使用指南", "应用示例"],
       "category": "documentation"
     },
     {
